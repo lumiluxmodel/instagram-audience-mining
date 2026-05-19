@@ -42,7 +42,7 @@ for the full funnel).
 ## Prerequisites
 
 1. **RapidAPI account** with a subscription to the `instagram-data19` API:
-   https://rapidapi.com/Lundehund/api/instagram-data19
+   https://rapidapi.com/socialcloeapi1/api/instagram-data19
    (Free tier exists; check rate limits — the parallel script defaults assume ≥125 req/min.)
 
 2. **Node.js** (for the MCP transport) — https://nodejs.org
@@ -285,8 +285,8 @@ this skill uses, but two cautions:
 
 ## Credits
 
-- Built on the [`instagram-data19`](https://rapidapi.com/Lundehund/api/instagram-data19)
-  RapidAPI feed by Lundehund.
+- Built on the [`instagram-data19`](https://rapidapi.com/socialcloeapi1/api/instagram-data19)
+  RapidAPI feed by socialcloeapi1.
 - Uses the [`mcp-remote`](https://www.npmjs.com/package/mcp-remote) transport
   to bridge RapidAPI's MCP endpoint into Claude clients.
 - Skill format follows the [Claude Code skill spec](https://docs.claude.com/claude-code/skills).
