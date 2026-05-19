@@ -1,0 +1,22 @@
+.env
+.mcp.json
+*.jsonl
+
+# Block working-output files at the repo root only — examples/ versions are
+# committed intentionally as demo data.
+/candidates_pool.csv
+/gothgirlnatalie_us_male_filtered.csv
+/gothgirlnatalie_us_male_VERIFIED.csv
+/us_male_verified_usernames.txt
+/about_enrichment.jsonl
+/enrich_about.log
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
